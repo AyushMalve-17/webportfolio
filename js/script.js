@@ -102,52 +102,7 @@ window.addEventListener('scroll', () => {
     });
 });
 
-// ============================================
-// PROFILE PHOTO UPLOAD
-// ============================================
-
-const profilePhotoContainer = document.querySelector('.profile-photo-container');
-const profilePhoto = document.getElementById('profilePhoto');
-const photoInput = document.getElementById('photoInput');
-
-profilePhotoContainer.addEventListener('click', () => {
-    photoInput.click();
-});
-
-photoInput.addEventListener('change', (e) => {
-    const file = e.target.files[0];
-    
-    if (file) {
-        // Check file size (max 5MB)
-        if (file.size > 5 * 1024 * 1024) {
-            alert('File size should be less than 5MB');
-            return;
-        }
-
-        // Check file type
-        if (!file.type.startsWith('image/')) {
-            alert('Please select an image file');
-            return;
-        }
-
-        // Create file reader and display image
-        const reader = new FileReader();
-        reader.onload = (event) => {
-            profilePhoto.src = event.target.result;
-            // Save to localStorage
-            localStorage.setItem('profilePhoto', event.target.result);
-        };
-        reader.readAsDataURL(file);
-    }
-});
-
-// Load profile photo from localStorage on page load
-window.addEventListener('load', () => {
-    const savedPhoto = localStorage.getItem('profilePhoto');
-    if (savedPhoto) {
-        profilePhoto.src = savedPhoto;
-    }
-});
+// Profile photo is now permanently set in assets/profile-photo.jpg
 
 // ============================================
 // CONTACT FORM HANDLING
