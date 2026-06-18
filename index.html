@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ayush M R - Computer Science and Engineering Student Portfolio">
+    <meta name="author" content="Ayush M R">
+    
+    <title>Ayush M R - CSE Student Portfolio</title>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <a href="#home" class="logo">Ayush M R</a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section / Home -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div style="display: flex; align-items: center; gap: 2rem; flex-wrap: wrap;">
+                        <h1 class="hero-title">Hi, I'm <span class="highlight">Ayush M R</span></h1>
+                        <div class="hero-image" style="flex-shrink: 0;">
+                            <div class="profile-photo-container">
+                                <img src="assets/profile-photo.jpg" alt="Ayush M R" class="profile-photo" id="profilePhoto">
+                                <div class="photo-overlay">
+                                    <p>Click to upload photo</p>
+                                </div>
+                                <input type="file" id="photoInput" class="photo-input" accept="image/*">
+                            </div>
+                        </div>
+                    </div>
+                    <p class="hero-subtitle">Computer Science and Engineering Student</p>
+                    <p class="hero-description">
+                        Final-year CSE student skilled in C, Java, and Python with strong expertise in Data Structures, Algorithms, and OOP. Passionate about building practical software solutions through web development, databases, and machine learning.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i> Contact Me
+                        </a>
+                        <a href="https://github.com/AyushMalve-17" class="btn btn-secondary" target="_blank">
+                            <i class="fab fa-github"></i> GitHub Profile
+                        </a>
+                        <a href="#" class="btn btn-outline" id="resumeBtn" title="Download Resume">
+                            <i class="fas fa-download"></i> Resume
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="about-content">
+                <p class="about-text">
+                    I'm a final-year Computer Science and Engineering student with a passion for software development and technological innovation. My journey has been defined by continuous learning and hands-on experience in building practical solutions.
+                </p>
+                <p class="about-text">
+                    I specialize in full-stack web development, databases, and machine learning. With a strong foundation in core computer science concepts, I'm interested in leveraging technology to solve real-world problems. Whether it's developing responsive web applications, optimizing database performance, or implementing ML models, I bring dedication and technical expertise to every project.
+                </p>
+                <p class="about-text">
+                    Beyond coding, I believe in collaborative problem-solving, continuous improvement, and staying updated with emerging technologies. I'm always eager to learn new frameworks, tools, and best practices to enhance my skillset and deliver impactful solutions.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2>Skills</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <!-- Technical Skills -->
+            <div class="skills-category">
+                <h3 class="skills-category-title">Technical Skills</h3>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h4>Python</h4>
+                        <p>Data analysis, ML models, scripting</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fab fa-java"></i>
+                        </div>
+                        <h4>Java</h4>
+                        <p>OOP, desktop applications, algorithms</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4>C</h4>
+                        <p>Data Structures, system programming</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-puzzle-piece"></i>
+                        </div>
+                        <h4>Algorithms</h4>
+                        <p>Problem solving, competitive programming</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4>SQL & MySQL</h4>
+                        <p>Database design, queries, optimization</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h4>Web Development</h4>
+                        <p>React, TypeScript, REST APIs, responsive design</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h4>Machine Learning</h4>
+                        <p>Data preprocessing, model building, predictions</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h4>MongoDB</h4>
+                        <p>NoSQL databases, aggregation, schema design</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="skills-category">
+                <h3 class="skills-category-title">Soft Skills</h3>
+                <div class="soft-skills-grid">
+                    <div class="soft-skill-item">
+                        <i class="fas fa-users"></i>
+                        <span>Teamwork</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-comments"></i>
+                        <span>Communication</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-lightbulb"></i>
+                        <span>Problem Solving</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-sync"></i>
+                        <span>Adaptability</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Time Management</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-bolt"></i>
+                        <span>Quick Learning</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-crown"></i>
+                        <span>Leadership</span>
+                    </div>
+                    <div class="soft-skill-item">
+                        <i class="fas fa-palette"></i>
+                        <span>Creativity</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="skills-category">
+                <h3 class="skills-category-title">Languages</h3>
+                <div class="languages-grid">
+                    <div class="language-item">English <span class="proficiency">Professional</span></div>
+                    <div class="language-item">Kannada <span class="proficiency">Native</span></div>
+                    <div class="language-item">Hindi <span class="proficiency">Fluent</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header">
+                <h2>Education</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Engineering</h3>
+                        <p class="degree">Computer Science and Engineering</p>
+                        <p class="institution">Rajeev Institute of Technology, Hassan</p>
+                        <p class="duration">Currently Pursuing (Final Year)</p>
+                        <p class="cgpa">CGPA: Still pursuing final year</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Pre University Course</h3>
+                        <p class="degree">PUC</p>
+                        <p class="institution">Brilliant PU College</p>
+                        <p class="percentage">Percentage: 79%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2>Projects</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Smart Price Analysis in Agriculture</h3>
+                        <p class="project-description">
+                            Developed a web-based platform providing farmers with real-time agricultural commodity prices across multiple markets. Integrated historical price comparison, trend analysis, multilingual support, and notification features to enhance accessibility and decision-making in the agricultural supply chain.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">React.js</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Chart.js</span>
+                            <span class="tag">REST APIs</span>
+                        </div>
+                        <div class="project-features">
+                            <span><i class="fas fa-check"></i> Real-time price tracking</span>
+                            <span><i class="fas fa-check"></i> Historical analysis</span>
+                            <span><i class="fas fa-check"></i> Interactive dashboards</span>
+                            <span><i class="fas fa-check"></i> Multilingual support</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-cloud-rain"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Rainfall Prediction System</h3>
+                        <p class="project-description">
+                            Developed a machine learning-based rainfall prediction system that forecasts the likelihood of rainfall using historical weather data and atmospheric parameters. Supports informed decision-making in agriculture, water resource management, and weather planning.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">Data Preprocessing</span>
+                            <span class="tag">Weather Dataset</span>
+                            <span class="tag">Scikit-learn</span>
+                        </div>
+                        <div class="project-features">
+                            <span><i class="fas fa-check"></i> ML model training</span>
+                            <span><i class="fas fa-check"></i> Atmospheric analysis</span>
+                            <span><i class="fas fa-check"></i> Accurate predictions</span>
+                            <span><i class="fas fa-check"></i> Data visualization</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <div class="section-header">
+                <h2>Certifications & Learning</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="certifications-grid">
+                <!-- Certification 1 -->
+                <div class="certification-card">
+                    <div class="cert-header">
+                        <div class="cert-logo mongodb">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <span class="cert-year">2025</span>
+                    </div>
+                    <h3>MongoDB - Basics to All Operations</h3>
+                    <p class="cert-issuer">MongoDB University</p>
+                    <p class="cert-description">
+                        Completed comprehensive MongoDB course gaining hands-on experience in NoSQL concepts, CRUD operations, schema design, indexing, aggregation pipelines, and data modeling.
+                    </p>
+                    <ul class="cert-skills">
+                        <li><i class="fas fa-check"></i> NoSQL Databases</li>
+                        <li><i class="fas fa-check"></i> Data Modeling</li>
+                        <li><i class="fas fa-check"></i> Aggregation Framework</li>
+                    </ul>
+                </div>
+
+                <!-- Certification 2 -->
+                <div class="certification-card">
+                    <div class="cert-header">
+                        <div class="cert-logo ibm">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <span class="cert-year">2026</span>
+                    </div>
+                    <h3>Getting Started with Artificial Intelligence</h3>
+                    <p class="cert-issuer">IBM</p>
+                    <p class="cert-description">
+                        Completed IBM's AI course gaining foundational knowledge of AI concepts, machine learning fundamentals, neural networks, and real-world AI applications.
+                    </p>
+                    <ul class="cert-skills">
+                        <li><i class="fas fa-check"></i> AI Fundamentals</li>
+                        <li><i class="fas fa-check"></i> Machine Learning</li>
+                        <li><i class="fas fa-check"></i> Neural Networks</li>
+                    </ul>
+                </div>
+
+                <!-- Certification 3 -->
+                <div class="certification-card">
+                    <div class="cert-header">
+                        <div class="cert-logo ramaiah">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <span class="cert-year">2026</span>
+                    </div>
+                    <h3>Contemporary Front-End Web Development</h3>
+                    <p class="cert-issuer">Ramaiah Academy of Skill and Development</p>
+                    <p class="cert-description">
+                        Participated in two-day workshop developing responsive e-commerce website prototype using HTML, CSS, and JavaScript with modern front-end practices.
+                    </p>
+                    <ul class="cert-skills">
+                        <li><i class="fas fa-check"></i> Responsive Design</li>
+                        <li><i class="fas fa-check"></i> Modern CSS</li>
+                        <li><i class="fas fa-check"></i> Web Development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Let's Connect!</h3>
+                    <p>Feel free to reach out for collaborations, opportunities, or just a friendly conversation.</p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:mave.ayush17@gmail.com">mave.ayush17@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+91636257527">+91 6362 57527</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <div>
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/AyushMalve-17" target="_blank">github.com/AyushMalve-17</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Hassan, Karnataka, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow Me</h4>
+                        <div class="social-icons">
+                            <a href="https://github.com/AyushMalve-17" target="_blank" title="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="mailto:mave.ayush17@gmail.com" title="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="tel:+91636257527" title="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                    <div class="form-feedback" id="formFeedback"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024-2026 Ayush M R. All rights reserved.</p>
+                <p>Final-year Computer Science and Engineering Student</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Back to Top</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
