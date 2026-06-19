@@ -147,7 +147,7 @@ If any files are missing, create them by copying the content provided.
 ```html
 <!-- Find these lines and update: -->
 <a href="mailto:mave.ayush17@gmail.com">mave.ayush17@gmail.com</a>
-<a href="tel:+91636257527">+91 6362 57527</a>
+<a href="tel:+916362572527">+91 63625 72527</a>
 <a href="https://github.com/AyushMalve-17">github.com/AyushMalve-17</a>
 ```
 

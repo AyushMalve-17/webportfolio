@@ -39,7 +39,7 @@
 ### Update Your Contact Info
 1. Find all instances of:
    - `mave.ayush17@gmail.com` → Your email
-   - `636257527` → Your phone (without +91)
+   - `6362572527` → Your phone (without +91)
    - `AyushMalve-17` → Your GitHub username
 
 2. Replace with your info

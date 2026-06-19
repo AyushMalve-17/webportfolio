@@ -76,7 +76,7 @@ python -m http.server 8000
 Open `index.html` and find + replace:
 - `Ayush M R` → Your name
 - `mave.ayush17@gmail.com` → Your email
-- `636257527` → Your phone
+- `6362572527` → Your phone
 - `AyushMalve-17` → Your GitHub username
 
 Save with Ctrl+S and see changes instantly!
@@ -306,7 +306,7 @@ Before sharing your portfolio:
 
 ### Your Portfolio Info (Already in it)
 - **Email**: mave.ayush17@gmail.com
-- **Phone**: +91 6362 57527
+- **Phone**: +91 63625 72527
 - **GitHub**: https://github.com/AyushMalve-17
 - **Location**: Hassan, Karnataka, India
 

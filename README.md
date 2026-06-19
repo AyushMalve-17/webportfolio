@@ -253,7 +253,7 @@ Update skill cards with your own skills. Edit:
 
 For questions or issues:
 - Email: mave.ayush17@gmail.com
-- Phone: +91 6362 57527
+- Phone: +91 63625 72527
 - GitHub: https://github.com/AyushMalve-17
 
 ## 📄 License

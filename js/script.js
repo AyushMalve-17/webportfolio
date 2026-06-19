@@ -173,11 +173,8 @@ const resumeBtn = document.getElementById('resumeBtn');
 resumeBtn.addEventListener('click', (e) => {
     e.preventDefault();
     
-    // Create a placeholder alert
-    alert('Resume download feature will be available soon!\n\nYou can contact me directly at:\nEmail: mave.ayush17@gmail.com\nPhone: +91 6362 57527');
-    
-    // Alternative: You can uncomment the line below if you have a resume file
-    // window.open('assets/Ayush_M_R_Resume.pdf', '_blank');
+    // Open the resume PDF
+    window.open('assets/Ayush_M_R_Resume.pdf', '_blank');
 });
 
 // ============================================
