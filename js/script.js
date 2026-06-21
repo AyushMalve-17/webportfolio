@@ -165,17 +165,13 @@ function showFormFeedback(message, type) {
 }
 
 // ============================================
-// RESUME DOWNLOAD
+// RESUME NAVIGATION
 // ============================================
 
 const resumeBtn = document.getElementById('resumeBtn');
 
-resumeBtn.addEventListener('click', (e) => {
-    e.preventDefault();
-    
-    // Open the resume PDF
-    window.open('assets/Ayush_M_R_Resume.pdf', '_blank');
-});
+// Resume button now links directly to #resume section
+// No additional handling needed
 
 // ============================================
 // SCROLL ANIMATIONS (Intersection Observer)
